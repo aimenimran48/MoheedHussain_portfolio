@@ -1,0 +1,83 @@
+/* Carousel container */
+#slider {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 30px 20px;
+}
+
+/* Carousel itself */
+#carouselExampleCaptions {
+    width: 80%;
+    max-width: 1200px;
+}
+
+/* Images */
+.carousel-item img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    display: block;
+}
+
+/* Make each slide a positioning container */
+.slide-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+/* Keep image responsive */
+.slide-wrapper img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Invisible clickable links */
+.slide-link {
+    position: absolute;
+    display: block;
+    z-index: 10;
+    background: transparent;
+}
+
+/* Optional: show clickable area while testing */
+/* .slide-link:hover {
+    background: rgba(0, 0, 255, 0.08);
+} */
+
+
+
+/* =========================
+   MOBILE CAROUSEL
+   ========================= */
+
+@media (max-width: 768px) {
+
+    #slider {
+        width: 100%;
+        min-height: 100svh;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        padding: 20px 15px;
+        box-sizing: border-box;
+    }
+
+    #carouselExampleCaptions {
+        width: 100%;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+
+    .carousel-item img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+        display: block;
+    }
+}
